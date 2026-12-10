@@ -6,9 +6,9 @@ Un lanzador pequeño para el emulador de Sega Model 2 que pone a funcionar Dayto
 
 ## Por qué existe esto
 
-Quería jugar Daytona USA bien, con mi Logitech G920 y su palanca H. El emulador de Model 2 lo corre perfecto, pero hacer funcionar el timón fue un enredo. El menú de controles es incómodo, los pedales quedaban invertidos, apenas existía el archivo de controles dejaban de funcionar las teclas de Test y Service, los botones del timón no hacían nada en los menús, y en algún momento todo se congeló en plena carrera.
+Cuando tenía unos 15 años soñaba con jugar Daytona USA en mi casa, en mi pantalla, con mi propio timón y force feedback de verdad. Muchos años después por fin tengo un Logitech G920 con palanca H, así que fue lo primero que quise hacer con él. El emulador de Model 2 lo corre perfecto, pero hacer funcionar el timón fue un enredo. El menú de controles es incómodo, los pedales quedaban invertidos, apenas existía el archivo de controles dejaban de funcionar las teclas de Test y Service, los botones del timón no hacían nada en los menús, y en algún momento todo se congeló en plena carrera.
 
-Después de una tarde larga de prueba y error (y de leer el archivo de configuración binario del emulador byte por byte) terminé con esto: un lanzador con la lista de juegos, una pantalla para probar el timón y un asistente que escribe el archivo de controles por ti.
+Después de mucha prueba y error (y de leer el archivo de configuración binario del emulador byte por byte) terminé con esto: un lanzador con la lista de juegos, una pantalla para probar el timón y un asistente que escribe el archivo de controles por ti.
 
 ## Qué hace
 

@@ -6,9 +6,9 @@ A small launcher for the Sega Model 2 emulator that gets Daytona USA working wit
 
 ## Why this exists
 
-I wanted to play Daytona USA properly with my Logitech G920 and its H-shifter. The Model 2 emulator runs it perfectly, but getting the wheel to work was a mess. The controls menu is awkward, the pedals came out inverted, once the controls file existed the keyboard shortcuts for Test and Service stopped working, the wheel buttons did nothing in the menus, and at one point everything froze in the middle of a race.
+When I was about 15 I used to imagine playing Daytona USA at home, on my own screen, with my own wheel and proper force feedback. Many years later I finally have a Logitech G920 with an H-shifter, so this was the first thing I wanted to do with it. The Model 2 emulator runs it perfectly, but getting the wheel to work was a mess. The controls menu is awkward, the pedals came out inverted, once the controls file existed the keyboard shortcuts for Test and Service stopped working, the wheel buttons did nothing in the menus, and at one point everything froze in the middle of a race.
 
-After a long evening of trial and error (and reading the emulator's binary config byte by byte) I ended up with this: a launcher with a game list, a wheel test screen and a wizard that writes the controls file for you.
+After a lot of trial and error (and reading the emulator's binary config byte by byte) I ended up with this: a launcher with a game list, a wheel test screen and a wizard that writes the controls file for you.
 
 ## What it does
 
