@@ -224,7 +224,7 @@ function Show-Prueba {
 
   $cargar = {
     $combo.Items.Clear()
-    $st.devs = @(Get-Dispositivos)
+    $st.devs = Get-Dispositivos
     foreach ($d in $st.devs) { [void]$combo.Items.Add("[$($d.id + 1)] $($d.nombre)  ($($d.vidpid))") }
     if ($combo.Items.Count -gt 0) {
       $idx = 0
